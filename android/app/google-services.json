@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069485283013",
+    "project_id": "tripmate-9a3f6",
+    "storage_bucket": "tripmate-9a3f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069485283013:android:2168d1e8c7e90161e102ac",
+        "android_client_info": {
+          "package_name": "com.example.tripmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCn45hlBdKdoujKdgaM1RLiVy41MijPono"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
